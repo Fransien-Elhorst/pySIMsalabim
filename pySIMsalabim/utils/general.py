@@ -246,7 +246,7 @@ def run_simulation(sim_type, cmd_pars, session_path, run_mode = False, verbose =
                     startMessage = True
             print(message)
         message = ''
-    result = result.returncode
+    # result = result.returncode
     return result, message
 
 
@@ -534,7 +534,7 @@ def run_simulation_filesafe(sim_type, cmd_pars, session_path, run_mode = False, 
             # shutil.move(os.path.join(tmp_folder, tJFile), os.path.join(session_path, tJFile))
             make_thread_safe_file_copy(os.path.join(tmp_folder, tJFile), session_path)
 
-    result = result.returncode
+    # result = result.returncode
     return result, message
 
 
